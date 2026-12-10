@@ -2,6 +2,8 @@
 
 reMarkable2 custom templates
 
+***UPDATE: Firmware 3.30 on my ReMarkable Pure stopped reading custom templates from `/usr/share/remarkable/templates/`. This seems to be a common issue, with new json-based "Method" templates taking over.***
+
 ## Creating Templates (using Inkscape)
 
 1. File | Document Properties
