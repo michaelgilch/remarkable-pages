@@ -4,8 +4,13 @@ reMarkable2 custom templates
 
 ***UPDATE: Firmware 3.30 on my ReMarkable Pure stopped reading custom templates from `/usr/share/remarkable/templates/`. This seems to be a common issue, with new json-based "Method" templates taking over.***
 
-## Creating Templates (using Inkscape)
+See `development-guide.md` for new development related research.
 
+All previous custom svg-based templates have been moved to `reference/legacy-custom-svg-templates/`.
+
+## Legacy Instructions
+
+### Creating Templates (using Inkscape)
 1. File | Document Properties
     - Format: custom (px)
     - Width: 1404 px
@@ -15,7 +20,7 @@ reMarkable2 custom templates
 3. Save as SVG
 4. Export as PNG with Alpha -> 255 (do not re-save)
 
-## Copying template to reMarkable
+### Copying template to reMarkable
 
 ```bash
 scp ./custom/template_name.*  root@10.11.99.1:/usr/share/remarkable/templates/
