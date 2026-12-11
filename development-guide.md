@@ -358,3 +358,30 @@ moves on to draw a writing line (`M L`). Negative x reaches left of the group's 
     ]
 }
 ```
+
+## Methods Test
+
+Created a JSON template and associated files (just lines), to verify custom 
+Methods can be added. See `./test/`.
+
+- Required generating a UUID rather than a filename to be usable on the web-app 
+	and phone. Use `UUID=$(uuidgen)`.
+- Left out of template on purpose: iconData, labels, and constants.
+- Metadata source is "custom" and visibleName differs to see which the picker
+	shows.
+
+```bash
+XDIR=/home/root/.local/share/remarkable/xochitl
+scp test/$UUID.* root@10.11.99.1:$XDIR/
+ssh root@10.11.99.1 "systemctl restart xochitl"
+```
+
+The name comes from the template, not the metadata.
+
+Once a method template is placed in the xochitl directory, it returns after being removed.
+
+An empty .tombstone file needs to be created to keep it from returning. Once xochitl restarts, the files will not be recreated and the .tombstone will be removed as well.
+
+
+
+
