@@ -38,8 +38,8 @@ for dir in "$@"; do
     files+=("$dir/$id.template" "$dir/$id.content" "$dir/$id.metadata")
 done
 
-# A tombstone left by an earlier remove would stop the template from coming back.
-ssh "$HOST" "cd $XDIR && for id in ${ids[*]}; do rm -f \$id.tombstone; done"
+# Clear a tombstone from an earlier remove, and the old thumbnail so a changed icon shows.
+ssh "$HOST" "cd $XDIR && for id in ${ids[*]}; do rm -rf \$id.tombstone \$id.thumbnails; done"
 scp -q "${files[@]}" "$HOST:$XDIR/"
 ssh "$HOST" "systemctl restart xochitl"
 echo "pushed: ${ids[*]}"
