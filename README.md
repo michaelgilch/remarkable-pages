@@ -1,6 +1,7 @@
-# rm2
+# remarkable-pages
 
-reMarkable2 custom templates
+reMarkable tablet custom templates/methods for the 2 and Pure.
+
 
 ***UPDATE: Firmware 3.30 on my ReMarkable Pure stopped reading custom templates from `/usr/share/remarkable/templates/`. This seems to be a common issue, with new json-based "Method" templates taking over.***
 
